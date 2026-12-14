@@ -1,8 +1,8 @@
 # --- Site settings ---
 title: MAPZ - Moroccan Association of Polytechnicians in Zurich
 tagline: "Moroccan Association of Polytechnicians in Zurich"
-description: "MAPZ est l'association officielle des étudiants et alumni marocains à l'ETH Zurich. MAPZ is the official association for Moroccan students and alumni at ETH Zurich — networking, events, mentorship at mapz.ch."
-keywords: "MAPZ, MAPZ ETH, mapz.ch, Moroccan Association Zurich, ETH Zurich Moroccan, Moroccan Students ETH, Polytechnicians Zurich, Morocco Switzerland, Moroccan Alumni Zurich"
+description: "MAPZ est l'association officielle des étudiants marocains à l'ETH Zurich. MAPZ is the official association for Moroccan students at ETH Zurich — networking, events, mentorship at mapz.ch."
+keywords: "MAPZ, MAPZ ETH, mapz.ch, Moroccan Association Zurich, ETH Zurich Moroccan, Moroccan Students ETH, Polytechnicians Zurich, Morocco Switzerland"
 theme: minimal-mistakes-jekyll
 
 email: "mapz.board@gmail.com"

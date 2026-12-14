@@ -13,7 +13,7 @@ header:
 
 title: "MAPZ"
 subtitle: "Moroccan Association of Polytechnicians in Zurich"
-excerpt: "Building a vibrant community of Moroccan students and alumni at ETH Zurich. We connect, inspire, and grow together."
+excerpt: "Building a vibrant community of Moroccan students at ETH Zurich. We connect, inspire, and grow together."
 
 ---
 
@@ -23,13 +23,13 @@ excerpt: "Building a vibrant community of Moroccan students and alumni at ETH Zu
     <div class="mapz-about-accent"></div>
     <h2 class="mapz-section-title">About MAPZ</h2>
     <p class="mapz-about-text">
-      MAPZ is the official association for Moroccan students and alumni at ETH Zurich. We bring together talented individuals to share experiences, support each other's academic and professional growth, and maintain our cultural connections.
+      MAPZ is the official association for Moroccan students at ETH Zurich. We bring together talented individuals to share experiences, support each other's academic and professional growth, and maintain our cultural connections.
     </p>
     <p class="mapz-about-text">
-      Whether you're just starting your studies or are a successful alumnus, MAPZ provides a welcoming space to network, learn, and grow.
+      Whether you're just starting your studies or finishing your degree, MAPZ provides a welcoming space to network, learn, and grow.
     </p>
     <p class="mapz-about-text" style="font-size:0.9em; opacity:0.75;">
-      Association des étudiants et alumni marocains à l'ETH Zurich — réseautage, événements, mentorat et échange culturel.
+      Association des étudiants marocains à l'ETH Zurich — réseautage, événements, mentorat et échange culturel.
     </p>
     <a href="/join/" class="mapz-cta-btn">Join MAPZ →</a>
   </div>
@@ -38,7 +38,7 @@ excerpt: "Building a vibrant community of Moroccan students and alumni at ETH Zu
 <!-- ═══════════ OUR IMPACT ═══════════ -->
 <div class="mapz-impact-section">
   <h2 class="mapz-section-title">Our Impact</h2>
-  <p class="mapz-section-subtitle">Building a thriving community of Moroccan students and alumni in Zurich.</p>
+  <p class="mapz-section-subtitle">Building a thriving community of Moroccan students in Zurich.</p>
   <div class="mapz-stats-grid">
     <div class="mapz-stat-card">
       <span class="mapz-stat-number">8</span>

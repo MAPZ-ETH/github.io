@@ -12,7 +12,7 @@ header:
 
 <div class="ab-intro-section">
   <div class="ab-intro-text">
-    <p>MAPZ (Moroccan Association of Polytechnicians in Zurich) is the official association for Moroccan students and alumni at ETH Zurich. We are a dynamic, welcoming community dedicated to fostering connections, supporting professional growth, and celebrating our shared Moroccan heritage.</p>
+    <p>MAPZ (Moroccan Association of Polytechnicians in Zurich) is the official association for Moroccan students at ETH Zurich. We are a dynamic, welcoming community dedicated to fostering connections, supporting professional growth, and celebrating our shared Moroccan heritage.</p>
     <p>Founded on the <strong>50th anniversary of the Green March</strong>, MAPZ brings together Moroccan polytechnicians who share a passion for excellence, culture, and community.</p>
   </div>
 </div>

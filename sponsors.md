@@ -9,7 +9,7 @@ excerpt: "Proud partners supporting the MAPZ community and our mission to empowe
 ---
 
 <div class="sp-intro">
-  <p>MAPZ is grateful to our sponsors who help us organize events, provide mentorship opportunities, and support our community. Their support enables us to create meaningful experiences for Moroccan students and alumni at ETH Zurich.</p>
+  <p>MAPZ is grateful to our sponsors who help us organize events, provide mentorship opportunities, and support our community. Their support enables us to create meaningful experiences for Moroccan students at ETH Zurich.</p>
 </div>
 
 ---

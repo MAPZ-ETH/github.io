@@ -19,11 +19,6 @@ excerpt: "Become a part of the official Moroccan student association at ETH Zuri
     <p>Moroccan students at ETH Zurich, all levels and departments</p>
   </div>
   <div class="jn-elig-card">
-    <span class="jn-elig-icon mapz-icon-red"><i class="fas fa-university"></i></span>
-    <h4>Alumni</h4>
-    <p>Moroccan graduates of ETH Zurich around the world</p>
-  </div>
-  <div class="jn-elig-card">
     <span class="jn-elig-icon mapz-icon-green"><i class="fas fa-globe"></i></span>
     <h4>Friends & Allies</h4>
     <p>Anyone interested in Moroccan culture and our community</p>
@@ -92,7 +87,6 @@ excerpt: "Become a part of the official Moroccan student association at ETH Zuri
           <option value="Master">Master</option>
           <option value="PhD">PhD</option>
           <option value="Postdoc">Postdoc</option>
-          <option value="Alumni">Alumni</option>
           <option value="Other">Other</option>
         </select>
       </div>
@@ -131,7 +125,7 @@ excerpt: "Become a part of the official Moroccan student association at ETH Zuri
 <div class="jn-faq">
   <details class="jn-faq-item">
     <summary>Do I have to be Moroccan to join?</summary>
-    <p>While MAPZ focuses on Moroccan students and alumni, we welcome anyone interested in our community and culture. Contact us to discuss!</p>
+    <p>While MAPZ focuses on Moroccan students, we welcome anyone interested in our community and culture. Contact us to discuss!</p>
   </details>
   <details class="jn-faq-item">
     <summary>Is there a membership fee?</summary>
@@ -140,10 +134,6 @@ excerpt: "Become a part of the official Moroccan student association at ETH Zuri
   <details class="jn-faq-item">
     <summary>When do you meet?</summary>
     <p>We organize regular events throughout the year. Check our <a href="/events/">Events page</a> for the full schedule!</p>
-  </details>
-  <details class="jn-faq-item">
-    <summary>Can I join as an alumnus?</summary>
-    <p>Absolutely! Alumni are a crucial part of our community. We'd love to have you share your experience with current students.</p>
   </details>
   <details class="jn-faq-item">
     <summary>How active do I need to be?</summary>
@@ -183,7 +173,7 @@ excerpt: "Become a part of the official Moroccan student association at ETH Zuri
 /* ---- Eligibility Cards ---- */
 .jn-eligibility {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 1.25rem;
   margin: 2rem 0;
 }
