@@ -62,11 +62,11 @@ header:
 ## Our Logo Story
 
 <div class="logo-story-section">
-  <p class="logo-story-intro">Every element of the MAPZ logo carries a piece of our identity,a story of heritage, knowledge, and ambition.</p>
+  <p class="logo-story-intro">Our emblem brings together the two places that shaped us: <strong>Morocco</strong> and <strong>ETH Zurich</strong>. The dome and the star are drawn with one single line, so neither can be taken away from the other.</p>
 
-  <!-- Full assembled logo -->
+  <!-- Full logo -->
   <div class="logo-story-assembled">
-    <img src="/logoSVG/all.svg" alt="MAPZ Logo" class="logo-story-full-img">
+    <img src="/assets/images/logo/mapz-embleme.svg" alt="MAPZ emblem" class="logo-story-full-img">
   </div>
 
   <!-- Individual part explanations -->
@@ -74,41 +74,31 @@ header:
 
     <div class="logo-story-part logo-story-reveal" data-direction="left">
       <div class="logo-story-part-img">
-        <img src="/logoSVG/map.svg" alt="Map of Morocco">
+        <img src="/assets/images/logo/logo-part-dome.svg" alt="The dome of the MAPZ emblem">
       </div>
       <div class="logo-story-part-text">
-        <h3>The Map</h3>
-        <p>The outline of Morocco sits at the heart of our logo, a proud reminder of where we come from. It symbolizes our <strong>Moroccan heritage</strong> and the geographical roots that connect every member of MAPZ, no matter where in the world they study or work.</p>
+        <h3>The Dome</h3>
+        <p>Inspired by the dome of the <strong>ETH Zurich main building</strong>, where MAPZ was founded. It stands for knowledge, rigour and the academic journey that every Moroccan polytechnician in Zurich shares.</p>
       </div>
     </div>
 
     <div class="logo-story-part logo-story-part--reverse logo-story-reveal" data-direction="right">
       <div class="logo-story-part-img">
-        <img src="/logoSVG/eth.svg" alt="ETH Zurich Building">
+        <img src="/assets/images/logo/logo-part-star.svg" alt="The star of the MAPZ emblem">
       </div>
       <div class="logo-story-part-text">
-        <h3>The ETH Building</h3>
-        <p>The iconic ETH Zurich main building represents the <strong>world-class institution</strong> that brings us together. It's a nod to academic excellence, innovation, and the shared journey of every Moroccan polytechnician who walks through ETH's doors.</p>
+        <h3>The Star</h3>
+        <p>The green five-pointed star of the <strong>Moroccan flag</strong> sits at the heart of the emblem: our roots, our identity and the values we carry with us, wherever we study or work.</p>
       </div>
     </div>
 
     <div class="logo-story-part logo-story-reveal" data-direction="left">
       <div class="logo-story-part-img">
-        <img src="/logoSVG/MAPZ-logo-ONLY-STAR.svg" alt="Stars">
+        <img src="/assets/images/logo/logo-part-line.svg" alt="The dome and the star drawn as one line">
       </div>
       <div class="logo-story-part-text">
-        <h3>The Star</h3>
-        <p>Drawn from the Moroccan flag, the star represents our <strong>aspirations and guiding light</strong>. It reflects the ambition of our community, reaching for the stars while staying grounded in our values and identity.</p>
-      </div>
-    </div>
-
-    <div class="logo-story-part logo-story-part--reverse logo-story-reveal" data-direction="right">
-      <div class="logo-story-part-img">
-        <img src="/logoSVG/MAPZ-logo-ONLY-WRITING.svg" alt="Moroccan Association of Polytechnicians in Zurich">
-      </div>
-      <div class="logo-story-part-text">
-        <h3>The Name</h3>
-        <p>The curved text wrapping the emblem reads <strong>"Moroccan Association of Polytechnicians in Zurich"</strong>: our full identity, arcing around the symbols like a unifying embrace that ties heritage, institution, and purpose together.</p>
+        <h3>One Line</h3>
+        <p>The star rises into the dome, and the dome rests on the arms of the star. Both are drawn with the <strong>same continuous line</strong>: Moroccan heritage and Swiss excellence are not side by side, they are woven together, just like the lives of our members.</p>
       </div>
     </div>
 

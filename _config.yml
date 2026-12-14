@@ -11,7 +11,7 @@ baseurl: ""
 permalink: pretty
 
 # --- Logo (Top-level) ---
-logo: /assets/images/TATTOO.png
+logo: /assets/images/logo/mapz-embleme.png
 
 # --- Analytics ---
 analytics:
