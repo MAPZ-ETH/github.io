@@ -66,7 +66,7 @@ header:
 
   <!-- Full logo -->
   <div class="logo-story-assembled">
-    <img src="/assets/images/logo/mapz-embleme-moyenne.svg" alt="MAPZ emblem" class="logo-story-full-img">
+    <img src="/assets/images/logo/mapz-embleme.svg" alt="MAPZ emblem" class="logo-story-full-img">
   </div>
 
   <!-- Individual part explanations -->
